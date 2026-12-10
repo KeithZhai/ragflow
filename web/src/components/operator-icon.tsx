@@ -20,6 +20,7 @@ import queritLogo from '@/assets/querit.png';
 import search1apiLogo from '@/assets/search1api.png';
 import searchapiLogo from '@/assets/searchapi.png';
 import specstreamLogo from '@/assets/svg/specstream.svg';
+import tinyfishLogo from '@/assets/svg/tinyfish.svg';
 import anySearchLogo from '@/assets/anysearch.webp';
 import { EnterpriseOperatorIconMap } from '@/ee/components/operator-icon';
 import { cn } from '@/lib/utils';
@@ -86,6 +87,7 @@ export const SVGIconMap = {
   [Operator.Search1APISearch]: 'search1api',
   [Operator.Search1APICrawl]: 'search1api',
   [Operator.SearchApiSearch]: 'searchapi',
+  [Operator.TinyFishSearch]: 'tinyfish',
   [Operator.SpecStreamSearch]: 'specstream',
   [Operator.SpecStreamExtract]: 'specstream',
   [Operator.AnySearchSearch]: 'anysearch',
@@ -186,6 +188,16 @@ const OperatorIcon = ({ name, className }: IProps) => {
     return (
       <img
         src={searchapiLogo}
+        alt=""
+        className={cn('size-5 object-contain', className)}
+      />
+    );
+  }
+
+  if (name === Operator.TinyFishSearch) {
+    return (
+      <img
+        src={tinyfishLogo}
         alt=""
         className={cn('size-5 object-contain', className)}
       />

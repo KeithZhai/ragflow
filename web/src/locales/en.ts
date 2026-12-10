@@ -3439,6 +3439,22 @@ Best for: Documents with flowing, contextually connected content — such as boo
       searchApiTimePeriodMonth: 'Past month',
       searchApiTimePeriodYear: 'Past year',
       searchApiApiKeyTip: 'Required. Create an API Key at searchapi.io.',
+      tinyFishSearch: 'TinyFish',
+      tinyFishSearchDescription:
+        'Search the web, news or research papers with the TinyFish Search API. Each result carries a title, URL and snippet. Requires an API Key.',
+      tinyFishDomainType: 'Domain type',
+      tinyFishDomainTypeTip:
+        'What to search. As an agent tool, the agent can choose per call.',
+      tinyFishDomainTypeWeb: 'Web',
+      tinyFishDomainTypeNews: 'News',
+      tinyFishDomainTypeResearchPaper: 'Research papers',
+      tinyFishLocation: 'Location',
+      tinyFishLocationTip:
+        'Country code for geo-targeted results, such as US, GB or DE. Leave empty to follow the language.',
+      tinyFishLanguage: 'Language',
+      tinyFishLanguageTip:
+        'Result language code, such as en, fr or de. Leave empty to follow the location.',
+      tinyFishApiKeyTip: 'Required. Create an API Key at agent.tinyfish.ai.',
       specStreamSearch: 'SpecStream',
       specStreamSearchDescription:
         'Search the live web with the SpecStream Search API and return ranked results with titles, URLs, and snippets. An API Key is required.',

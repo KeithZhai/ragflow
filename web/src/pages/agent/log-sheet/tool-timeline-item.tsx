@@ -39,6 +39,7 @@ type IToolIcon =
   | Operator.Search1APISearch
   | Operator.Search1APICrawl
   | Operator.SearchApiSearch
+  | Operator.TinyFishSearch
   | Operator.SpecStreamSearch
   | Operator.SpecStreamExtract
   | Operator.AnySearchSearch

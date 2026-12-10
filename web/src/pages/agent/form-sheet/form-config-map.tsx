@@ -28,6 +28,7 @@ import Search1APIForm from '../form/search1api-form';
 import SearchApiForm from '../form/searchapi-form';
 import SpecStreamExtractForm from '../form/specstream-extract-form';
 import SpecStreamForm from '../form/specstream-form';
+import TinyFishSearchForm from '../form/tinyfish-form';
 import AnySearchExtractForm from '../form/anysearch-extract-form';
 import AnySearchSearchForm from '../form/anysearch-search-form';
 import YouComForm from '../form/youcom-form';
@@ -111,6 +112,9 @@ export const FormConfigMap: Partial<Record<Operator, OperatorFormConfig>> = {
   },
   [Operator.SearchApiSearch]: {
     component: SearchApiForm,
+  },
+  [Operator.TinyFishSearch]: {
+    component: TinyFishSearchForm,
   },
   [Operator.SpecStreamSearch]: {
     component: SpecStreamForm,
