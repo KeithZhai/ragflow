@@ -164,8 +164,9 @@ func (s *TinyFishSearchTool) InvokableRun(ctx context.Context, argsJSON string, 
 	resp, err := s.helper.Do(ctx,
 		http.MethodGet, tinyFishSearchEndpoint+"?"+params.Encode(), "", "",
 		map[string]string{
-			"X-API-Key": s.apiKey,
-			"Accept":    "application/json",
+			"X-API-Key":        s.apiKey,
+			"X-TF-Client-Name": "ragflow",
+			"Accept":           "application/json",
 		},
 	)
 	if err != nil {

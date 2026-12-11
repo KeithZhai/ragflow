@@ -115,6 +115,9 @@ func TestTinyFishSearch_BuildRequest(t *testing.T) {
 	if got := req.Header.Get("X-API-Key"); got != "tf-test" {
 		t.Errorf("X-API-Key = %q, want trimmed key", got)
 	}
+	if got := req.Header.Get("X-TF-Client-Name"); got != "ragflow" {
+		t.Errorf("X-TF-Client-Name = %q, want ragflow", got)
+	}
 	if strings.Contains(req.URL.RawQuery, "tf-test") {
 		t.Errorf("query string %q carries the API key", req.URL.RawQuery)
 	}
